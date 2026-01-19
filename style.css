@@ -87,10 +87,29 @@ nav>ul>li>a {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    height: 760px;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.cir-bac-img{
+    position: absolute;
+    z-index: 1;
+    top: 85%;
 }
 
-.circle-img {
+.micro-img{
+    position: absolute;
+    z-index: 2;
+    top: 175%;
+}
+
+.new{
+    position: absolute;
+    z-index: 3;
+}
+
+
+.cir-img {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -114,18 +133,25 @@ nav>ul>li>a {
     border: none;
     color: black;
     top: 120px;
-    right: 590px;
+    right: 580px;
 }
 
-.back-img-micro {
+/* .back-img-micro {
     display: flex;
     justify-content: center;
     align-items: center;
-}
+} */
+
+
+
+
+
 
 .main-item {
-    text-align: center;
-    margin-top: 30px;
+/* padding-top: 25%; */
+text-align: center;
+padding-top: 380px;
+    
 }
 
 .main-item>h1 {
@@ -168,6 +194,12 @@ nav>ul>li>a {
     margin-right: 5px;
     color: #07db40;
 }
+
+
+
+
+
+
 
 /* Podcast section code start */
 .Podcast-item {
@@ -514,9 +546,53 @@ iframe {
     /* .cir-bac-img{
     max-width: 200px;
 } */
-    .back-first-img {
-        max-width: 100%;
-    }
+  
+.back-first-img {
+    background-image: url(./image/hero-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.cir-bac-img{
+    position: absolute;
+    z-index: 1;
+    top: 35%;
+    width: 60%;
+    height: 250%;
+}
+
+.micro-img{
+    position: absolute;
+    z-index: 2;
+    top: 75%;
+    width: 30%;
+    height: 160%;
+}
+
+.new{
+    position: absolute;
+    z-index: 3;
+    left: 50%;
+    top: 10%;
+}
+
+.main-item{
+    padding-top: 200px;
+}
+
+
+
+
+
+
+
+
+
+
+
 
     .Podcast-item {
         padding: 0 20px;
