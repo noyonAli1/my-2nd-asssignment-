@@ -675,6 +675,61 @@ iframe {
 
 
 
+    .main-socal-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 20px;
+    }
+
+
+    .cosal-first,
+    .cosal-icon2,
+    .cosal-icon3,
+    .cosal-icon4 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .hello {
+        padding-bottom: 20px;
+    }
+
+  .socal-name {
+        font-size: 2rem;
+        padding-top: 60px;
+    }
+    
+    .container-card-socal-icon{
+        max-width: 80%;
+        margin: 0 auto;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     .Featured-card-container {
         flex-direction: column;
         align-items: center;
