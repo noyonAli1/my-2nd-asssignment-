@@ -547,40 +547,53 @@ iframe {
     max-width: 200px;
 } */
   
-.back-first-img {
-    background-image: url(./image/hero-bg.png);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+.back-first-img { 
     height: 100%;
     width: 100%;
     position: relative;
 }
 .cir-bac-img{
-    position: absolute;
-    z-index: 1;
     top: 35%;
     width: 60%;
-    height: 250%;
+    height: 290%;
 }
 
 .micro-img{
     position: absolute;
     z-index: 2;
-    top: 75%;
-    width: 30%;
-    height: 160%;
+    top: 80%;
+    width: 32%;
+    height: 180%;
 }
 
-.new{
+
+
+.new {
+    color: #FFFFFF;
     position: absolute;
+    padding: 8px 40px;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: rgb(8, 182, 34);
+    border-radius: 20px;
+    border: none;
+    color: rgb(238, 233, 233);
+    top: 130px;
+    right: 580px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     position: absolute;
     z-index: 3;
-    left: 50%;
-    top: 10%;
+    left: 63%;
+    top: 45%;
 }
-
 .main-item{
-    padding-top: 200px;
+    padding-top: 240px;
+    padding-bottom: 30px;
+}
+.main-item-p{
+    padding: 0 5px 10px 5px;
 }
 
 
@@ -736,6 +749,45 @@ iframe {
     .section-width {
         padding: 0 20px;
     }
+
+
+
+
+.new {
+    color: #FFFFFF;
+    position: absolute;
+    padding: 8px 40px;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: rgb(8, 182, 34);
+    border-radius: 20px;
+    border: none;
+    color: rgb(238, 233, 233);
+    top: 130px;
+    right: 580px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     position: absolute;
+    z-index: 3;
+    left: 60%;
+    top: 110%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
